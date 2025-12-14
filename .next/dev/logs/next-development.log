@@ -1,0 +1,259 @@
+[00:00:03.282] Server  LOG      ✓ Ready in 1983ms
+[00:00:06.508] Server  LOG      ○ Compiling / ...
+[00:00:12.272] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:12.672] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:12.672] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:12.672] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1765666580248}
+[00:00:52.148] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:52.835] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:52.836] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:52.836] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/#projects color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/#projects","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1765666620412}
+[00:00:57.637] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:58.373] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:58.373] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:58.373] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/#projects color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/#projects","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1765666625911}
+[00:11:12.769] Server  LOG      ✓ Compiled in 623ms
+[00:14:25.323] Server  LOG      ✓ Compiled in 213ms
+[00:20:43.602] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:20:43.606] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:20:45.366] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:20:45.366] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:20:53.871] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:20:53.871] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:20:55.438] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:20:55.438] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:25:32.241] Server  LOG      ✓ Compiled in 621ms
+[00:26:45.108] Server  LOG      ✓ Compiled in 120ms
+[00:27:42.351] Server  LOG      ✓ Compiled in 183ms
+[00:38:12.053] Server  LOG      ✓ Compiled in 540ms
+[00:41:57.221] Server  LOG      ✓ Compiled in 275ms
+[00:56:47.666] Server  LOG      ✓ Compiled in 412ms
+[00:56:52.373] Browser ERROR   ./reactportfolio/components/projects.tsx:9:32
+Parsing ecmascript source code failed
+   7 |   const projects = [
+   8 |     {
+>  9 |       title: "Concept Idea of """,
+     |                                ^^
+  10 |       description: "A full-featured online shopping platform with cart, checkout, and payment integration.",
+  11 |       image: "/ecommerce-website-mockup.png",
+  12 |       technologies: ["React", "Next.js", "Stripe", "Tailwind"],
+
+Expected ',', got 'string literal (, "")'
+
+Import trace:
+  Server Component:
+    ./reactportfolio/components/projects.tsx
+    ./reactportfolio/app/page.tsx
+[00:57:01.703] Server  LOG      ✓ Compiled in 106ms
+[00:58:24.874] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:58:25.304] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:58:25.304] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:58:25.304] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1765670072880}
+[01:02:19.031] Server  LOG      ✓ Compiled in 186ms
+[01:04:46.626] Server  LOG      ✓ Compiled in 89ms
+[01:05:22.979] Server  LOG      ✓ Compiled in 111ms
+[01:12:54.363] Browser ERROR   ./reactportfolio/components/projects.tsx:26:22
+Parsing ecmascript source code failed
+  24 |       description: "Real-time weather application with location-based forecasts and interactive maps.",
+  25 |       image: "/splash.png",
+> 26 |       technologies: ["Java, Android SDK, XML Layouts, AndroidX],
+     |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  27 |       github: "https://github.com/azxcaaa/SplashScreen-PrExam1",
+  28 |       demo: "https://demo.com",
+  29 |     },
+
+Unterminated string constant
+
+Import trace:
+  Server Component:
+    ./reactportfolio/components/projects.tsx
+    ./reactportfolio/app/page.tsx
+[01:12:59.366] Browser ERROR   ./reactportfolio/components/projects.tsx:26:22
+Parsing ecmascript source code failed
+  24 |       description: "Real-time weather application with location-based forecasts and interactive maps.",
+  25 |       image: "/splash.png",
+> 26 |       technologies: ["Java', Android SDK, XML Layouts, AndroidX],
+     |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  27 |       github: "https://github.com/azxcaaa/SplashScreen-PrExam1",
+  28 |       demo: "https://demo.com",
+  29 |     },
+
+Unterminated string constant
+
+Import trace:
+  Server Component:
+    ./reactportfolio/components/projects.tsx
+    ./reactportfolio/app/page.tsx
+[01:13:01.365] Browser ERROR   ./reactportfolio/components/projects.tsx:26:38
+Parsing ecmascript source code failed
+  24 |       description: "Real-time weather application with location-based forecasts and interactive maps.",
+  25 |       image: "/splash.png",
+> 26 |       technologies: ["Java", Android SDK, XML Layouts, AndroidX],
+     |                                      ^^^
+  27 |       github: "https://github.com/azxcaaa/SplashScreen-PrExam1",
+  28 |       demo: "https://demo.com",
+  29 |     },
+
+Expected ',', got 'SDK'
+
+Import trace:
+  Server Component:
+    ./reactportfolio/components/projects.tsx
+    ./reactportfolio/app/page.tsx
+[01:13:03.356] Browser ERROR   ./reactportfolio/components/projects.tsx:26:37
+Parsing ecmascript source code failed
+  24 |       description: "Real-time weather application with location-based forecasts and interactive maps.",
+  25 |       image: "/splash.png",
+> 26 |       technologies: ["Java", Android" SDK, XML Layouts, AndroidX],
+     |                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  27 |       github: "https://github.com/azxcaaa/SplashScreen-PrExam1",
+  28 |       demo: "https://demo.com",
+  29 |     },
+
+Unterminated string constant
+
+Import trace:
+  Server Component:
+    ./reactportfolio/components/projects.tsx
+    ./reactportfolio/app/page.tsx
+[01:24:59.816] Server  LOG      ✓ Compiled in 436ms
+[01:25:00.370] Browser ERROR   ./reactportfolio/components/projects.tsx:1:10
+Ecmascript file had an error
+> 1 | import { useState } from "react"
+    |          ^^^^^^^^
+  2 | import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
+  3 | import { Button } from "@/components/ui/button"
+  4 | import { ExternalLink, Github, X } from "lucide-react"
+
+You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+
+Import trace:
+  Server Component:
+    ./reactportfolio/components/projects.tsx
+    ./reactportfolio/app/page.tsx
+[01:28:35.063] Server  LOG      ✓ Compiled in 227ms
+[01:28:38.131] Server  LOG      ✓ Compiled in 125ms
+[01:28:38.962] Server  LOG      ✓ Compiled in 131ms
+[01:28:40.457] Server  LOG      ✓ Compiled in 99ms
+[01:28:58.684] Server  LOG      ✓ Compiled in 122ms
+[01:29:00.212] Server  LOG      ✓ Compiled in 108ms
+[01:29:06.608] Server  LOG      ✓ Compiled in 104ms
+[01:29:39.289] Server  LOG      ✓ Compiled in 110ms
+[01:29:46.359] Server  LOG      ✓ Compiled in 99ms
+[01:29:57.250] Server  LOG      ✓ Compiled in 98ms
+[01:30:07.740] Server  LOG      ✓ Compiled in 108ms
+[01:30:09.988] Server  LOG      ✓ Compiled in 103ms
+[01:30:11.261] Server  LOG      ✓ Compiled in 135ms
+[01:30:15.770] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[01:30:15.770] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[01:30:28.223] Server  LOG      ✓ Compiled in 143ms
+[01:31:21.592] Server  LOG      ✓ Compiled in 152ms
+[01:31:57.091] Server  LOG      ✓ Compiled in 121ms
+[01:32:42.643] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[01:32:42.644] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[01:32:43.505] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[01:32:43.505] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[01:33:36.857] Server  LOG      ✓ Compiled in 424ms
+[01:33:37.356] Browser WARN    Image with src "http://localhost:3000/tras.jpg" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height.
+[01:33:49.825] Server  LOG      ✓ Compiled in 125ms
+[01:35:09.140] Server  LOG      ✓ Compiled in 101ms
+[01:35:31.015] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:35:31.773] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:35:31.773] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:35:31.773] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1765672299342}
+[01:35:37.297] Server  LOG      ✓ Compiled in 182ms
+[01:35:47.315] Server  LOG      ✓ Compiled in 158ms
+[01:35:57.325] Server  LOG      ✓ Compiled in 202ms
+[01:35:58.357] Browser ERROR   ./reactportfolio/components/cebu-trip.tsx:102:13
+Parsing ecmascript source code failed
+  100 |               </CardContent>
+  101 |             </Card>
+> 102 |           ))}
+      |             ^
+  103 |         </div>
+  104 |
+  105 |         {/* Lightbox Modal */}
+
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+
+Import trace:
+  Server Component:
+    ./reactportfolio/components/cebu-trip.tsx
+    ./reactportfolio/app/page.tsx
+[01:36:28.351] Server  LOG      ✓ Compiled in 108ms
+[01:36:29.357] Browser ERROR   ./reactportfolio/components/cebu-trip.tsx:79:15
+Parsing ecmascript source code failed
+  77 |           An engaging learning journey exploring top tech companies in Cebu and Bohol, providing hands-on insights into industry practices and real-world software development.
+  78 |             <Card key={index}
+> 79 |               <CardHeader>
+     |               ^
+  80 |                 <div className="flex items-center gap-4 mb-2">
+  81 |                   <span className="px-4 py-1 bg-primary text-primary-foreground rounded-full text-sm font-semibold">
+  82 |                     {day.day}
+
+Expression expected
+
+Import trace:
+  Server Component:
+    ./reactportfolio/components/cebu-trip.tsx
+    ./reactportfolio/app/page.tsx
+[01:36:31.030] Server  LOG      ✓ Compiled in 112ms
+[01:36:31.367] Browser ERROR   ./reactportfolio/components/cebu-trip.tsx:78:30
+Parsing ecmascript source code failed
+  76 |           <p className="text-lg text-muted-foreground leading-relaxed">
+  77 |           An engaging learning journey exploring top tech companies in Cebu and Bohol, providing hands-on insights into industry practices and real-world software development.
+> 78 |             <Card key={index}?
+     |                              ^
+  79 |               <CardHeader>
+  80 |                 <div className="flex items-center gap-4 mb-2">
+  81 |                   <span className="px-4 py-1 bg-primary text-primary-foreground rounded-full text-sm font-semibold">
+
+Expected '</', got '?'
+
+Import trace:
+  Server Component:
+    ./reactportfolio/components/cebu-trip.tsx
+    ./reactportfolio/app/page.tsx
+[01:36:32.739] Server  LOG      ✓ Compiled in 109ms
+[01:36:33.356] Browser ERROR   ./reactportfolio/components/cebu-trip.tsx:102:13
+Parsing ecmascript source code failed
+  100 |               </CardContent>
+  101 |             </Card>
+> 102 |           ))}
+      |             ^
+  103 |         </div>
+  104 |
+  105 |         {/* Lightbox Modal */}
+
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+
+Import trace:
+  Server Component:
+    ./reactportfolio/components/cebu-trip.tsx
+    ./reactportfolio/app/page.tsx
+[01:37:17.503] Server  LOG      ✓ Compiled in 187ms
+[01:38:08.511] Server  LOG      ✓ Compiled in 148ms
+[01:38:23.882] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[01:38:23.883] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:46:16.309] Server  LOG      ✓ Compiled in 203ms
+[02:46:37.843] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:46:37.843] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:46:39.403] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:46:39.403] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:47:58.289] Server  LOG      ✓ Compiled in 336ms
+[02:48:00.381] Server  LOG      ✓ Compiled in 620ms
+[02:48:08.283] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:48:08.962] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:48:08.962] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[02:48:08.962] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/#contact color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/#contact","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1765676656534}
+[02:50:02.729] Server  LOG      ✓ Compiled in 553ms
+[02:50:36.673] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:50:36.673] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:50:38.338] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:50:38.339] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:50:42.486] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:50:42.486] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:50:44.167] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[02:50:44.167] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.

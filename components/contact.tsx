@@ -1,14 +1,14 @@
 "use client"
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-import { Facebook, Github, Linkedin, Mail } from "lucide-react"
+import { Facebook, Github, Linkedin, Mail, Phone } from "lucide-react"
 
 export default function Contact() {
   const socialLinks = [
     { icon: Github, href: "https://github.com/dashboard", label: "GitHub" },
-    { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
     { icon: Facebook, href: "https://www.facebook.com/alexa.oviedo1811", label: "Facebook" },
-    { icon: Mail, href: "mailto:alexa.oviedo@hcdc.edu.ph", label: "Email" },
+    { icon: Mail, href: "mailto:alexa.oviedo@hcdc.edu.ph", label: "Email: alexa.oviedo@hcdc.edu.ph" },
+    { icon: Phone, href: "tel:09947315471", label: "Phone: 09947315471" },
   ]
 
   return (

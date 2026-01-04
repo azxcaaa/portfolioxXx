@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react"
 import Link from "next/link"
+import Image from "next/image"
 import { Menu, X } from "lucide-react"
 
 export default function Navigation() {
@@ -18,8 +19,7 @@ export default function Navigation() {
 
   const navLinks = [
     { href: "#home", label: "Home" },
-
-
+    { href: "#about", label: "About Me" },
     { href: "#projects", label: "Projects" },
     { href: "#cebu", label: "Tour" },
     { href: "#certifications", label: "Certifications" },
@@ -34,8 +34,11 @@ export default function Navigation() {
     >
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
-          <Link href="#home" className="text-xl font-bold">
-            Portfolio
+          <Link href="#home" className="flex items-center gap-2">
+            <div className="relative w-10 h-10 rounded-full overflow-hidden border border-border">
+              <Image src="/idpicture.jpg" alt="Logo" fill className="object-cover" />
+            </div>
+            <span className="text-xl font-bold">Portfolio</span>
           </Link>
 
           {/* Desktop Navigation */}

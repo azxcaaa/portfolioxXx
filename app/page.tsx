@@ -1,7 +1,6 @@
 import Hero from "@/components/hero"
+import About from "@/components/about"
 import Navigation from "@/components/navigation"
-
-
 import Projects from "@/components/projects"
 import CebuTrip from "@/components/cebu-trip"
 import Certifications from "@/components/certifications"
@@ -13,6 +12,7 @@ export default function Home() {
     <main className="min-h-screen">
       <Navigation />
       <Hero />
+      <About />
 
 
       <Projects />
